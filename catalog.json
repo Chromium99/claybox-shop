@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "launcher": null,
+  "post": null,
+  "friends": null,
+  "games": [
+    {
+      "id": "parry-kong",
+      "title": "Parry Kong",
+      "tagline": "Parry first. Punch second",
+      "about": "Kong was the champion. Then he took a nap. While he slept, an orangutan named Rufus walked off with the championship belt.\n\nParry Kong is a third person action game where defence wins fights. Block at the right moment to turn a punch aside, wear the other fighter down, and finish the round with a throw, a slam or a fist the size of a door.\n\n- Nine levels, from a green valley to a boxing ring downtown\n- Nine bosses, each with their own weapon, moves and finisher\n- Five minibosses guarding the road\n- Precise parries: good timing breaks their guard, mashing gets you hit\n- Nine moves to learn, plus a star punch you charge by fighting well\n- 27 medals, golden bananas and hidden gloves to find, and a belt for every level you master\n- Three difficulties, and outfits to buy with your coins\n- The Rumble: endless rounds in the ring with an upgrade after each one\n- Full controller support with vibration, and every button can be changed\n\nRufus is waiting in the ring. He thinks Kong is still asleep.",
+      "version": "1.0",
+      "date": "2026-12-31T22:14:13.7110798-05:00",
+      "added": "2026-12-31T22:14:13.7110798-05:00",
+      "exe": "ParryKong.exe",
+      "installed": 611396915,
+      "cover": "games/parry-kong/pictures/cover-d967b934f9.png",
+      "banner": "games/parry-kong/pictures/banner-1b9163d234.png",
+      "icon": "games/parry-kong/pictures/icon-45d9b1356a.png",
+      "fresh": null,
+      "multi": "",
+      "pad": "full",
+      "dev": "King Von",
+      "pub": null,
+      "tags": [
+        "action",
+        "adventure",
+        "retro"
+      ],
+      "shots": [
+        "games/parry-kong/pictures/shot-321c937efc.png",
+        "games/parry-kong/pictures/shot-98adfee6c5.png",
+        "games/parry-kong/pictures/shot-c9ba8147ff.png",
+        "games/parry-kong/pictures/shot-1f8c76ecc0.png",
+        "games/parry-kong/pictures/shot-cb9fb6101f.png",
+        "games/parry-kong/pictures/shot-8ca5491626.png",
+        "games/parry-kong/pictures/shot-f8a82ea964.png",
+        "games/parry-kong/pictures/shot-ae0d0e5072.png",
+        "games/parry-kong/pictures/shot-56727cb05f.png",
+        "games/parry-kong/pictures/shot-25137e97b4.png",
+        "games/parry-kong/pictures/shot-6f0a4bd033.png",
+        "games/parry-kong/pictures/shot-e04a77afa9.png"
+      ],
+      "videos": [
+        {
+          "file": {
+            "url": "https://github.com/Chromium99/claybox-shop/releases/download/videos/parry-kong-92d582b3dcf7.mp4",
+            "size": 20808776,
+            "sha": "92d582b3dcf70e7b58cc62cd6dd21a9bacab953386b805db4b80ddc367b40260",
+            "key": null
+          },
+          "poster": "games/parry-kong/pictures/still-9e460e163a.jpg",
+          "seconds": 43.73
+        }
+      ],
+      "achievements": [],
+      "wares": null,
+      "parts": [
+        {
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.001",
+          "size": 100663296,
+          "sha": "19cfa3976cfb1b63e090eb744471b11824031279ad687775ee7f7e4f51e8774f",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.002",
+          "size": 100663296,
+          "sha": "bf51e009097ebea8d0845f0e37c240b372be3187db17d45379b041989f68b414",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.003",
+          "size": 100663296,
+          "sha": "835b2b4d8e8dc0bc6375d2714746b4831ab965092b8d06d70d21ae7937339954",
+          "key": null
+        },
+        {
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.004",
+          "size": 93603727,
+          "sha": "08655ead573688a438e901760a4fd499a242ee1c56af65a6a3854b55e5275a2d",
+          "key": null
+        }
+      ],
+      "notes": [
+        {
+          "version": "1.0",
+          "date": "2026-12-31T22:14:13.7110798-05:00",
+          "text": "First version."
+        }
+      ]
+    }
+  ]
+}
