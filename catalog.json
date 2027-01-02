@@ -9,11 +9,11 @@
       "title": "Parry Kong",
       "tagline": "Parry first. Punch second",
       "about": "Kong was the champion. Then he took a nap. While he slept, an orangutan named Rufus walked off with the championship belt.\n\nParry Kong is a third person action game where defence wins fights. Block at the right moment to turn a punch aside, wear the other fighter down, and finish the round with a throw, a slam or a fist the size of a door.\n\n- Nine levels, from a green valley to a boxing ring downtown\n- Nine bosses, each with their own weapon, moves and finisher\n- Five minibosses guarding the road\n- Precise parries: good timing breaks their guard, mashing gets you hit\n- Nine moves to learn, plus a star punch you charge by fighting well\n- 27 medals, golden bananas and hidden gloves to find, and a belt for every level you master\n- Three difficulties, and outfits to buy with your coins\n- The Rumble: endless rounds in the ring with an upgrade after each one\n- Full controller support with vibration, and every button can be changed\n\nRufus is waiting in the ring. He thinks Kong is still asleep.",
-      "version": "1.0",
-      "date": "2026-12-31T22:14:13.7110798-05:00",
+      "version": "1.1",
+      "date": "2027-01-01T19:10:05.1408596-05:00",
       "added": "2026-12-31T22:14:13.7110798-05:00",
       "exe": "ParryKong.exe",
-      "installed": 611396915,
+      "installed": 528377293,
       "cover": "games/parry-kong/pictures/cover-d967b934f9.png",
       "banner": "games/parry-kong/pictures/banner-1b9163d234.png",
       "icon": "games/parry-kong/pictures/icon-45d9b1356a.png",
@@ -57,31 +57,36 @@
       "wares": null,
       "parts": [
         {
-          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.001",
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.1/parry-kong-1.1.zip.001",
           "size": 100663296,
-          "sha": "19cfa3976cfb1b63e090eb744471b11824031279ad687775ee7f7e4f51e8774f",
+          "sha": "9fc992b540cbc0baebaede624954bf2f8a7b3584e2e2a4d7fd1508c8157225b9",
           "key": null
         },
         {
-          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.002",
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.1/parry-kong-1.1.zip.002",
           "size": 100663296,
-          "sha": "bf51e009097ebea8d0845f0e37c240b372be3187db17d45379b041989f68b414",
+          "sha": "35f4aa6aa5da7373c97ca9ce08b442cd020a22557c731abb9ab6bb3e06b22e68",
           "key": null
         },
         {
-          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.003",
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.1/parry-kong-1.1.zip.003",
           "size": 100663296,
-          "sha": "835b2b4d8e8dc0bc6375d2714746b4831ab965092b8d06d70d21ae7937339954",
+          "sha": "c3dbc7d44102305560e304b3328714b17d0e3dda5aed874cb73ae60d1054bba7",
           "key": null
         },
         {
-          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.0/parry-kong-1.0.zip.004",
-          "size": 93603727,
-          "sha": "08655ead573688a438e901760a4fd499a242ee1c56af65a6a3854b55e5275a2d",
+          "url": "https://github.com/Chromium99/claybox-shop/releases/download/parry-kong-1.1/parry-kong-1.1.zip.004",
+          "size": 43239328,
+          "sha": "6e1c96ae2df51995522a56357eb25986cb84398830dea34552d3e5a7195de4b5",
           "key": null
         }
       ],
       "notes": [
+        {
+          "version": "1.1",
+          "date": "2027-01-01T19:10:05.1408596-05:00",
+          "text": "Various huge updates!"
+        },
         {
           "version": "1.0",
           "date": "2026-12-31T22:14:13.7110798-05:00",
